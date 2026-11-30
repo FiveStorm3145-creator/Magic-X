@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Headphones Arc -->
+    <path
+        android:strokeWidth="4.5"
+        android:strokeColor="#A855F7"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M34,54 C34,42.95 42.95,34 54,34 C65.05,34 74,42.95 74,54" />
+
+    <!-- Left Ear Cup -->
+    <path
+        android:pathData="M30,50 L36,50 A3,3 0 0 1 39,53 L39,63 A3,3 0 0 1 36,66 L30,66 A3,3 0 0 1 27,63 L27,53 A3,3 0 0 1 30,50 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="27"
+                android:startY="50"
+                android:endX="39"
+                android:endY="66"
+                android:type="linear">
+                <item android:color="#06B6D4" android:offset="0.0" />
+                <item android:color="#3B82F6" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Right Ear Cup -->
+    <path
+        android:pathData="M72,50 L78,50 A3,3 0 0 1 81,53 L81,63 A3,3 0 0 1 78,66 L72,66 A3,3 0 0 1 69,63 L69,53 A3,3 0 0 1 72,50 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="69"
+                android:startY="50"
+                android:endX="81"
+                android:endY="66"
+                android:type="linear">
+                <item android:color="#A855F7" android:offset="0.0" />
+                <item android:color="#EC4899" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Center Waveform Bars / Sound Pulse -->
+    <!-- Bar 1 -->
+    <path
+        android:pathData="M44,53 L46,53 A1,1 0 0 1 47,54 L47,60 A1,1 0 0 1 46,61 L44,61 A1,1 0 0 1 43,60 L43,54 A1,1 0 0 1 44,53 Z"
+        android:fillColor="#06B6D4" />
+    <!-- Bar 2 -->
+    <path
+        android:pathData="M49,47 L51,47 A1,1 0 0 1 52,48 L52,66 A1,1 0 0 1 51,67 L49,67 A1,1 0 0 1 48,66 L48,48 A1,1 0 0 1 49,47 Z"
+        android:fillColor="#38BDF8" />
+    <!-- Bar 3 (Center Tall) -->
+    <path
+        android:pathData="M54,43 L56,43 A1,1 0 0 1 57,44 L57,70 A1,1 0 0 1 56,71 L54,71 A1,1 0 0 1 53,70 L53,44 A1,1 0 0 1 54,43 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="43"
+                android:endX="56"
+                android:endY="71"
+                android:type="linear">
+                <item android:color="#F43F5E" android:offset="0.0" />
+                <item android:color="#C084FC" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Bar 4 -->
+    <path
+        android:pathData="M59,48 L61,48 A1,1 0 0 1 62,49 L62,65 A1,1 0 0 1 61,66 L59,66 A1,1 0 0 1 58,65 L58,49 A1,1 0 0 1 59,48 Z"
+        android:fillColor="#C084FC" />
+    <!-- Bar 5 -->
+    <path
+        android:pathData="M64,52 L66,52 A1,1 0 0 1 67,53 L67,61 A1,1 0 0 1 66,62 L64,62 A1,1 0 0 1 63,61 L63,53 A1,1 0 0 1 64,52 Z"
+        android:fillColor="#EC4899" />
+</vector>
